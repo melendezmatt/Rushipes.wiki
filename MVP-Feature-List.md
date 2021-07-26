@@ -1,3 +1,9 @@
+## Creating a new pantry store 
+* Be able to create a new pantry 
+* Be able to edit the contents of a pantry 
+* Be able to delete the entirety of a pantry entirely 
+
+
 ## Browse and search ingredients to add to a user's pantry
 * Be able to catalogue the contents of a user's kitchen through search functionality
 * Be able to edit and delete ingredients inside their pantry 
