@@ -46,6 +46,8 @@
 | id                 | integer   | not null, primary key     |
 | recipe_id          | integer   | foreign key               |
 | pantry_id          | integer   | foreign key               |
+| ingredient_name    | string(255) | not null                |
+| ingredient_image_url| string(255) | not null                |
 | description        | string(255) | not null                |
 | calories           | integer   | not null                  |
 | protein            | integer   | not null                  |
