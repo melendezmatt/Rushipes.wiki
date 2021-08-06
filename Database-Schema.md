@@ -1,3 +1,5 @@
+![schema](https://user-images.githubusercontent.com/79602970/128454307-3b83a122-24eb-4e82-b8c3-7dad4e8849fb.PNG)
+
 ## `users`
 
 |  column name   | data type | details                   |
