@@ -31,22 +31,19 @@
 # Pantries
 > * As a logged in user, I want to be able to populate my virtual pantry with the contents of my real life pantry 
 >> * After logging in
->>> * I can use the search bar functionality to add various food products into my virtual pantry
->>> * I can edit certain food items with my virtual pantry
->>> * I can delete a singular food item within my virtual pantry 
+>>> * I can manually add a new pantry
+>>> * I can edit my pantry at any time
+>>> * I can delete my pantry at any time
 > * As a logged in user, I can access my pantry at any time through the navigation bar 
 >> * While on my profile page or after clicking the pantry tab in the navigation bar 
->>> * I will have the ability to view the contents of my pantry
+>>> * I will have the ability to view the contents of a single pantry
 
-# Recipes 
-> * As a logged in user, I want to be able to generate recipes based on the contents of my pantry
+# Recipes
+> * As a logged in user, I want to be able to create a new recipe
 >> * After logging in
->>> * I can use the search bar functionality to find recipes that coincide with the ingredients I have on hand
->>> * I can hit a button that will return a random recipe that I can follow 
->>> * I will have the ability to saved these recipes for future use
-
-# Filters 
-> * As a logged in user, I want to be able to generate recipes with more filtration such as dietary restriction, cuisine, or prep time
->> * After logging in
->>> * I will be able to further designate my preferences for what recipes I would like to show up once generating recipes
->>> * I can tick multiple preferences at a time to have a more precise recipe of my restrictions
+>>> * I can manually add a new recipe
+>>> * I can edit my recipe at any time
+>>> * I can delete my recipe at any time
+> * As a logged in user, I can access my recipe at any time through the navigation bar 
+>> * While on my profile page or after clicking the recipe tab in the navigation bar 
+>>> * I will have the ability to view the contents of a single recipe
