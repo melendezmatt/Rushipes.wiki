@@ -1,4 +1,4 @@
-API Routes
+# API Routes
 
 
-`/<int:id>/all-pantries` - GET all user's pantries
+> * `/<int:id>/all-pantries` - GET all user's pantries
