@@ -1,5 +1,3 @@
-![dbschema](https://user-images.githubusercontent.com/79602970/128453717-b5a25145-3970-4b45-84b2-4add19556afd.PNG)
-
 ## `users`
 
 |  column name   | data type | details                   |
@@ -11,39 +9,47 @@
 
 ## `pantries`
 
-|  column name       | data type | details                   |
-|--------------------|-----------|---------------------------|
-| id                 | integer   | not null, primary key     |
-| user_id            | integer   | not null, foreign key     |
-| ingredients_id     | integer   | not null, foreign key     |
+|  column name       | data type  | details                   |
+|--------------------|------------|---------------------------|
+| id                 | integer    | not null, primary key     |
+| user_id            | integer    | not null, foreign key     |
+| pantry_name        | string(40) | not null                  |
+| pantry_image_url   | string(255)| not null                  |
+| location           | string(255)| not null                  |
+| about              | string(500)| not null                  |
 
 * `user_id` references `users.id`
-* `ingredients_id` references `ingredients.id`
+
+## `recipes`
+
+|  column name       | data type  | details                   |
+|--------------------|------------|---------------------------|
+| id                 | integer    | not null, primary key     |
+| user_id            | integer    | not null, foreign key     |
+| recipe_name        | string(40) | not null                  |
+| recipe_image_url   | string(255)| not null                  |
+| about              | string(500)| not null                  |
+| instructions       | string(500)| not null                  |
+| prep_time          | integer    | not null                  |
+| cook_time          | integer    | not null                  |
+| servings           | integer    | not null                  |
+| type               | integer    | not null                  |
+
+* `user_id` references `users.id`
 
 ## `ingredients`
 
 |  column name       | data type | details                   |
 |--------------------|-----------|---------------------------|
 | id                 | integer   | not null, primary key     |
-| user_id            | integer   | not null, foreign key     |
-| pantry_id          | integer   | not null, foreign key     |
-| about              | textarea  | not null                  |
+| recipe_id          | integer   | foreign key               |
+| pantry_id          | integer   | foreign key               |
+| description        | string(255) | not null                |
 | calories           | integer   | not null                  |
 | protein            | integer   | not null                  |
 | sugar              | integer   | not null                  |
+| amount             | integer   | not null                  |
+        
 
-* `user_id` references `users.id`
+* `recipe_id` references `recipe.id`
 * `pantry_id` references `pantries.id`
-
-## `recipes`
-
-|  column name       | data type | details                   |
-|--------------------|-----------|---------------------------|
-| id                 | integer   | not null, primary key     |
-| user_id            | integer   | not null, foreign key     |
-| ingredients_id     | integer   | not null, foreign key     |
-| instructions       | textarea  | not null                  |
-
-* `user_id` references `users.id`
-* `ingredients_id` references `ingredients.id`
-
