@@ -1,3 +1,5 @@
+![dbschema](https://user-images.githubusercontent.com/79602970/128453717-b5a25145-3970-4b45-84b2-4add19556afd.PNG)
+
 ## `users`
 
 |  column name   | data type | details                   |
